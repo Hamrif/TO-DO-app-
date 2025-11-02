@@ -1,0 +1,72 @@
+body{
+    text-decoration: none;
+    margin:0px;
+    padding:0px;
+    text-align: center;
+    background-color: blanchedalmond;
+}
+h1{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+input{
+    text-align:left;
+    width: 20rem;
+    height:1.5rem;
+    border:2px solid gray;
+    border-radius: 3px;
+    margin-bottom:20px;
+    padding-left:1rem;
+}
+#addBtn{
+    appearance: none;
+    width:5rem;
+    height:1.7rem;
+    border:2px solid rgb(46, 45, 45);
+    border-radius: 3px;
+    color:white;
+    background-color:rgb(46, 45, 45);
+}
+
+ul{
+    margin-left:0px;
+    padding:0px;
+}
+.task{
+    width:80vw;
+   
+    padding-top:0.5rem;
+    padding-bottom:0.5rem;
+    display:flex;
+    
+    margin-left:0;
+    align-items: center;
+    color:white;
+    margin-left:6rem;
+    margin-bottom:0.5rem;
+
+
+    
+}
+.taskBtn{
+     appearance: none;
+    width:5rem;
+    height:1.5rem;
+    border:2px solid rgb(255, 255, 255);
+    border-radius: 3px;
+    color:black;
+    background-color:rgb(255, 255, 255);
+
+}
+
+.activitydiv{
+    margin-left:2rem;
+    margin-right:5rem;
+    width:75rem;
+    display:flex;
+    justify-content: left;
+    align-items:center;
+    text-align:left;
+
+    
+}
